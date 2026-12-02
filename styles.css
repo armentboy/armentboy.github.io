@@ -1,0 +1,244 @@
+:root {
+            --mustard: #F4A261;
+            --turquoise: #70acd1;
+            --charcoal: #264653;
+            --white: #FFFFFF;
+            --light: #FDFBF7;
+        }
+
+html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+    color: #263445;
+    background-color: var(--light);
+    line-height: 1.5;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+        header{
+            border-style: solid solid none solid;
+            border-width: 5px;
+            border-color: var(--turquoise);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .Logo{
+            color: var(--turquoise);
+            font-size: 21px;
+        }
+        nav{
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            padding: 12px 0;
+        }
+
+        #projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 70px;
+        }
+
+        #projects h2 {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .project-card {
+            border: 5px solid var(--turquoise);
+            border-style: dashed;
+            padding: 30px;
+            flex: 1 1 250px;
+        }
+
+        nav a {
+            color: var(--mustard);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+            min-width: 60px;
+            max-width: 60px;
+            min-height: 20px;
+            max-height: 20px;
+            text-align: center;
+        }
+        nav a:hover{
+            color: var(--mustard);
+            font-size: 20px;
+        }
+
+        .hero {
+            border-style: none solid solid solid;
+            border-width: 5px;
+            border-color: var(--turquoise);
+            min-height: 350px;
+            display: flex;
+            align-items: center;
+            padding: 80px 10%;
+            margin-bottom: 200px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+            color: var(--mustard);
+        }
+
+        h2{
+            color: var(--turquoise);
+            font-size: 38px;
+            
+        }
+
+        h3{
+            color: var(--mustard);
+            font-size: 26px;
+        }
+
+        p{
+            font-size: 15px;
+        }
+
+        li{
+            font-size: 15px;
+        }
+
+        main{
+            margin-bottom: 10px;
+        }
+
+        .main-sections{
+            border-style: solid;
+            border-width: 5px;
+            border-color: var(--turquoise);
+            margin-bottom: 20px;
+            padding: 18px 8%;
+        }
+
+        #webpage-btn {
+            color: var(--mustard);
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        #webpage-btn:hover {
+            text-decoration: underline;
+        }
+
+        .images{
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .images img {
+            width: 400px; 
+            height: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .images:hover img{
+            transform: scale(0.9);
+        }
+
+        .images img:hover {
+            transform: scale(1.1);
+        }
+
+        .subrayado-parpadeante {
+            font-size: 20px;
+            font-weight: bold;
+            animation: parpadear-subrayado 0.1s steps(1, end) infinite;
+        }
+
+        @keyframes parpadear-subrayado {
+                0%, 100% {
+                color: red; /* Visible */
+            }
+            60% {
+                color: transparent; /* Oculto */
+            }
+        }
+
+/* Example element selector: affects the entire visible page. */
+
+
+/* TODO 1: Style header with background-color, color, text-align, padding. */
+
+/* TODO 2: Style nav links and headings. */
+
+/* TODO 3: Create a class selector .panel for portfolio sections. */
+
+/* TODO 4: Create a class selector .project-card with border, padding, margin. */
+
+/* TODO 5: Experiment with display:flex, gap, and flex-wrap for project cards. */
+
+/* TODO 6: Style images so they fit smaller screens. */
+
+/* TODO 7: Add a simple @media rule for mobile screen widths. */
+
+/* ABOVE ARE JUST GUIDELINES, YOU CAN DESIGN YOUR OWN WEBPAGES WITH YOUR PREFERRED CSS RULES*/
+
+footer{
+    color: var(--turquoise);
+}
+
+footer a{
+    color: var(--mustard);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .hero {
+        padding: 40px 8%;
+    }
+
+    .main-sections {
+        padding: 18px 5%;
+    }
+
+    .images{
+            padding: 0px;
+            display: block;
+            gap: 0px;
+            align-items: center;
+            justify-content: center;
+    }
+
+    .images img {
+            width: 400px; 
+    }
+
+    .images:hover img{
+            transform: scale(1);
+    }
+
+    .images img:hover {
+            transform: scale(1);
+    }
+}
